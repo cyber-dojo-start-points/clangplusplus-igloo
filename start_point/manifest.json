@@ -1,5 +1,5 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_igloo:bd09ab4@sha256:96280ea69623721613d4b1f22d054baad31e66c1e74d7b7ccdb127734cc03a0b",
+  "image_name": "ghcr.io/cyber-dojo-languages/clangpp_igloo:d62d654@sha256:ea72f65a099155e62c5abab6f07a23601a29deb80652a5ca18a0645c13f18d1d",
   "display_name": "C++ (clang++ 23.1.8), Igloo 1.1.1",
   "language": [
     "C++ (clang++)",
